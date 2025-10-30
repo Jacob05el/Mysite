@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SO VERY LIMITED – Technical Consulting & IT Support</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff;
+            color: #222;
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        h1, h2 {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: 60px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 40px;
+            margin-bottom: 30px;
+            color: #222;
+        }
+
+        .hero {
+            position: relative;
+            height: 100vh;
+            background: url('https://plus.unsplash.com/premium_photo-1733317429945-a3688f50430b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1315') center/cover no-repeat;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.6);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+        }
+
+        .about, .services, .advantages, .process, .contact-form, .contacts {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .about img {
+            width: 40%;
+            float: right;
+            margin-left: 40px;
+            border-radius: 10px;
+        }
+
+        .services-grid, .advantages-grid, .process-grid {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .service, .advantage, .step {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .contacts {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 100px 10%;
+        }
+
+        .contacts img {
+            width: 45%;
+            border-radius: 10px;
+        }
+
+        .contacts-content {
+            width: 50%;
+        }
+
+        .contacts a {
+            color: #00d8ff;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 24px;
+        }
+
+        .highlight {
+            color: #00d8ff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>SO VERY LIMITED</h1>
+            <p style="font-size:24px;">Empowering small businesses with smart, tailored technology solutions. We provide expert consulting, software development, and IT support designed to help you work faster, safer, and more efficiently.</p>
+        </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="about">
+        <h2>Who We Are</h2>
+        <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Team working in office">
+        <p>At SO VERY LIMITED, we help small businesses bridge the gap between technology and growth. Our team specializes in designing and maintaining IT infrastructures, writing efficient software, and providing continuous technical support. We focus on understanding your business first — then delivering solutions that make your daily operations smoother and more productive.</p>
+        <p>Whether you need system optimization, custom software, or reliable tech consulting, our team brings real-world experience and a personal approach to every project. We value long-term partnerships built on trust, transparency, and measurable results.</p>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services">
+        <h2>What We Do Best</h2>
+        <div class="services-grid">
+            <div class="service">
+                <h3>Technical Consulting Services</h3>
+                <p>We assess your current technology setup and provide actionable strategies for improvement. From cybersecurity audits to infrastructure scaling, we ensure your business technology is efficient and secure.</p>
+            </div>
+            <div class="service">
+                <h3>IT & Software Support</h3>
+                <p>Our team offers continuous monitoring and fast-response support. We troubleshoot, maintain, and optimize your systems so you can focus on what matters most — running your business smoothly.</p>
+            </div>
+            <div class="service">
+                <h3>Custom Programming Solutions</h3>
+                <p>We build tailor-made applications and tools to automate tasks, improve workflows, and enhance your customer experience. Every line of code is written with performance and security in mind.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADVANTAGES -->
+    <section class="advantages">
+        <h2>Why Choose Us</h2>
+        <div class="advantages-grid">
+            <div class="advantage">
+                <h3>Personalized Approach</h3>
+                <p>We listen closely to your goals and challenges, then craft custom strategies that fit your business — not generic solutions that only half work.</p>
+            </div>
+            <div class="advantage">
+                <h3>Technical Precision</h3>
+                <p>Our consultants and engineers bring deep technical knowledge and proven problem-solving experience, ensuring every solution is reliable and scalable.</p>
+            </div>
+            <div class="advantage">
+                <h3>Commitment to Growth</h3>
+                <p>We see ourselves as your long-term technology partner — helping you adapt, evolve, and grow as the digital landscape changes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process">
+        <h2>How We Work</h2>
+        <div class="process-grid">
+            <div class="step">
+                <h3>1. Discovery & Strategy</h3>
+                <p>We begin by analyzing your current systems and understanding your goals. From there, we create a clear, actionable plan tailored to your needs.</p>
+            </div>
+            <div class="step">
+                <h3>2. Implementation</h3>
+                <p>Our team develops, configures, and deploys the necessary solutions while ensuring minimal disruption to your operations.</p>
+            </div>
+            <div class="step">
+                <h3>3. Support & Optimization</h3>
+                <p>Once launched, we provide continuous monitoring, updates, and adjustments — keeping your systems efficient and secure over time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM TEXT -->
+    <section class="contact-form">
+        <h2>Let’s Talk About Your Next Project</h2>
+        <p>Have a question or ready to improve your IT setup? Fill out the form below and our consultants will get back to you within one business day.</p>
+        <p>We’re here to simplify your technology and help your business perform at its best.</p>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="contacts">
+        <div class="contacts-content">
+            <h2>Get in Touch</h2>
+            <p>We’d love to hear from you. Whether you’re exploring new software solutions or need help improving your existing systems — reach out to our team.</p>
+            <p>Email us directly at <a href="mailto:team@soveryltd.pro">team@soveryltd.pro</a></p>
+            <p>Address: 4 Tabora Avenue, Canvey Island, SS8 9QH</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216" alt="Contact team">
+    </section>
+
+</body>
+</html>
